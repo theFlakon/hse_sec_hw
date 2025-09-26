@@ -1,5 +1,8 @@
 .PHONY: clear
 CC := cc
+
+CFLAGS := -Werror -Wall -Wextra
+
 SRC = ./src/main.c ./src/math_funcs.c ./src/io_funcs.c 
 OBJS = $(patsubst ./src/%.c, ./build/%.o, $(SRC))
 TARGET = pr

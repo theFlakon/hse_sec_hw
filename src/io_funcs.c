@@ -36,7 +36,7 @@ get_inp_data(long long* first_nm, long long* sec_nm)
 void
 err_msg(const char* msg)
 {
-    fprintf(stderr, "Error occured: %s\n", msg);
+    fprintf(stderr,"Error occured: %s\n", msg);
 }
 
 void 

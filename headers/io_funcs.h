@@ -1,6 +1,7 @@
 #ifndef IO_FUNCS_H
 #define IO_FUNCS_H
 
+// TODO: docs
 bool get_inp_data(long long* first_nm, long long* sec_nm);
 void err_msg(const char* msg);
 void welcome_msg();

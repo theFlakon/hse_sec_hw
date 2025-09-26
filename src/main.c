@@ -4,8 +4,7 @@
 #include "io_funcs.h"
 #include "math_funcs.h"
 
-int 
-main()
+int main()
 { 
     long long first_nm = 0, sec_nm = 0, result = 0;
 
@@ -14,8 +13,10 @@ main()
     while (TRUE)
     {
         printf("\nEnter two nums:\n");
-
-        if (!get_inp_data(&first_nm, &sec_nm))
+        //
+        // TODO: q to quit
+        
+        if (!get_inp_data(&first_nm, &sec_nm)) 
         {
             err_msg("ivalid input data, try again.");
         }
